@@ -1,0 +1,50 @@
+personal|Have you ever pretended to be busy to avoid someone?
+personal|Have you ever read someone's private messages without their permission?
+personal|Have you ever blamed someone else for something you did?
+personal|Have you ever pretended to like a gift you hated?
+personal|Have you ever eavesdropped on a private conversation?
+personal|Have you ever told someone you were on your way when you hadn't left yet?
+personal|Have you ever pretended not to see a message so you didn't have to reply?
+personal|Have you ever taken credit for someone else's idea?
+personal|Have you ever lied about your age?
+personal|Have you ever secretly eaten someone else's food?
+money|Have you ever lied about how much something cost?
+money|Have you ever hidden a purchase from a partner or family member?
+money|Have you ever exaggerated your salary to impress someone?
+money|Have you ever pretended to have less money than you do?
+money|Have you ever kept extra change a cashier gave you by mistake?
+money|Have you ever inflated an expense claim at work or school?
+money|Have you ever borrowed money with no real intention of repaying it?
+money|Have you ever lied on a form to get a discount or benefit?
+money|Have you ever split a bill unfairly and let others overpay?
+money|Have you ever sold something while hiding a defect?
+habits|Have you ever lied about how much you exercise?
+habits|Have you ever told someone you had already eaten when you hadn't?
+habits|Have you ever pretended to be asleep to avoid a conversation?
+habits|Have you ever lied about how much screen time you have per day?
+habits|Have you ever skipped brushing your teeth and told someone you did?
+habits|Have you ever told someone you finished a book or movie you didn't?
+habits|Have you ever pretended to follow a diet you secretly abandoned?
+habits|Have you ever called in sick when you were perfectly healthy?
+habits|Have you ever set an alarm you knew you would snooze indefinitely?
+habits|Have you ever lied about how late you stayed up?
+social|Have you ever pretended to agree with someone's opinion to avoid conflict?
+social|Have you ever laughed at a joke you didn't find funny?
+social|Have you ever told someone their work was great when you thought it was bad?
+social|Have you ever exaggerated a story to make it more interesting?
+social|Have you ever pretended to know someone you had completely forgotten?
+social|Have you ever given a fake compliment you didn't mean?
+social|Have you ever pretended to be more confident than you felt?
+social|Have you ever told a white lie to spare someone's feelings?
+social|Have you ever pretended to enjoy an event you were miserable at?
+social|Have you ever acted more interested in someone's hobby than you actually were?
+work|Have you ever exaggerated your skills on a resume or application?
+work|Have you ever taken a longer break than you were supposed to?
+work|Have you ever let a colleague take the blame for a shared mistake?
+work|Have you ever pretended to be working while doing something else?
+work|Have you ever taken office supplies home without permission?
+work|Have you ever said you submitted work you actually hadn't finished?
+work|Have you ever pretended to understand instructions when you were completely lost?
+work|Have you ever taken credit for a team effort as your own?
+work|Have you ever looked busy specifically when a manager walked by?
+work|Have you ever recommended someone you knew wasn't right for a role?
